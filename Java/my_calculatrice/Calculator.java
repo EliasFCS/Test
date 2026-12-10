@@ -28,12 +28,12 @@ public class Calculator extends JFrame implements ActionListener {
   private static final Theme LIGHT_THEME = Theme.fromHex("Light", 0xEEF1F6, 0xFFFFFF, 0x1E222A, 0xCDD4E0, 0xFFFFFF, 0x1E222A, 0xD6DCE8, 0x1E222A, 0xD9534F, 0x4285F4, 0x2E9E6B, 0xFFFFFF);
   private static final Theme[] THEMES = {
       Theme.fromHex("Golden (Default)", 0x16130E, 0x221D15, 0xFFE082, 0xB88A2E, 0x2E281E, 0xFAF0D7, 0x4A3E28, 0xFFE082, 0xA83E34, 0xB07C16, 0xCC941E, 0xFFFAEB),
-      null, // Placeholder for System theme
+      null,
       LIGHT_THEME,
       DARK_THEME,
       Theme.fromHex("Ocean", 0x0D1B2A, 0x1B263B, 0xE0E1DD, 0x415A77, 0x1B324F, 0xE0F0FF, 0x415A77, 0xE0F0FF, 0xC14953, 0x0096C7, 0x2A9D8F, 0xFFFFFF),
       Theme.fromHex("Emerald", 0x0C1C16, 0x142C23, 0xD8F3DC, 0x40916C, 0x1B4332, 0xE8F8EC, 0x2D6A4F, 0xD8F3DC, 0xB54448, 0x40916C, 0x52B788, 0xFFFFFF),
-      Theme.fromHex("Violet", 0x181226, 0x261D3A, 0xEDE6FF, 0x7B61B8, 0x30254A, 0xF3EEFF, 0x4A3A70, 0xEDE6FF, 0xC44569, 0x8A5CE0, 0xA855F7, 0xFFFFFF),
+      Theme.fromHex("Lavender", 0x181226, 0x261D3A, 0xEDE6FF, 0x9469bc, 0x252b6c, 0xF3EEFF, 0xe59ded, 0xEDE6FF, 0x7b7e38, 0x583a9d, 0xf2ade5, 0xFFFFFF),
       Theme.fromHex("Neon", 0x0C0C16, 0x141424, 0x00F5D4, 0x7209B7, 0x1C1C32, 0xEBF8FF, 0x342658, 0x00F5D4, 0xF72585, 0x7209B7, 0x00BBF9, 0xFFFFFF)
   };
   private static final String[] BUTTON_LABELS = {
@@ -61,7 +61,7 @@ public class Calculator extends JFrame implements ActionListener {
   public Calculator() { buildWindow(); }
 
   private void buildWindow() {
-    setTitle("Calculator");
+    setTitle("Golden Calculator");
     setSize(345, 500);
     setLocationRelativeTo(null);
     setResizable(false);
