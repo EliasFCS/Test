@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320" role="img" aria-label="Modèle de boîte CSS (Box Model)">
+  <rect x="10" y="10" width="540" height="300" rx="14" fill="#0F172A"/>
+  <rect x="40" y="30" width="480" height="260" rx="10" fill="#1D4ED8" stroke="#93C5FD" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="56" y="54" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">MARGIN (marge externe transparente)</text>
+  <rect x="85" y="70" width="390" height="195" rx="8" fill="#15803D" stroke="#86EFAC" stroke-width="2"/>
+  <text x="101" y="94" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">BORDER (bordure de l'élément)</text>
+  <rect x="130" y="110" width="300" height="130" rx="6" fill="#CA8A04" stroke="#FDE047" stroke-width="2"/>
+  <text x="146" y="134" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">PADDING (marge interne)</text>
+  <rect x="180" y="152" width="200" height="64" rx="6" fill="#F8FAFC" stroke="#334155" stroke-width="2"/>
+  <text x="280" y="185" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A">CONTENT (width x height)</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240" role="img" aria-label="Ownership et Borrowing en Rust">
+  <rect x="8" y="8" width="624" height="224" rx="14" fill="#1C1411" stroke="#FB923C" stroke-width="2"/>
+  <text x="320" y="34" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFF7ED">Règles d'Ownership et d'Emprunt (Borrow Checker)</text>
+  <rect x="28" y="60" width="176" height="145" rx="10" fill="#292524" stroke="#FB923C" stroke-width="2"/>
+  <text x="116" y="86" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FDBA74">1. Ownership (Move)</text>
+  <text x="116" y="116" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#F8FAFC">let s1 = String::from("ok");</text>
+  <text x="116" y="140" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#F8FAFC">let s2 = s1;</text>
+  <text x="116" y="172" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#CBD5E1">s1 est invalidé, s2 possède</text>
+  <text x="116" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#CBD5E1">et libère en fin de portée.</text>
+  <rect x="232" y="60" width="176" height="145" rx="10" fill="#292524" stroke="#38BDF8" stroke-width="2"/>
+  <text x="320" y="86" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7DD3FC">2. Emprunts &amp;T</text>
+  <text x="320" y="116" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#F8FAFC">let r1 = &amp;s;</text>
+  <text x="320" y="140" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#F8FAFC">let r2 = &amp;s;</text>
+  <text x="320" y="172" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#CBD5E1">Plusieurs lectures</text>
+  <text x="320" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#CBD5E1">simultanées autorisées.</text>
+  <rect x="436" y="60" width="176" height="145" rx="10" fill="#292524" stroke="#4ADE80" stroke-width="2"/>
+  <text x="524" y="86" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#86EFAC">3. Emprunt &amp;mut T</text>
+  <text x="524" y="116" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#F8FAFC">let m = &amp;mut s;</text>
+  <text x="524" y="140" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#F8FAFC">m.push_str("!");</text>
+  <text x="524" y="172" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#CBD5E1">Une seule référence</text>
+  <text x="524" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#CBD5E1">mutable exclusive à la fois.</text>
+</svg>

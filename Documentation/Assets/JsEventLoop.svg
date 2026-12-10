@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240" role="img" aria-label="Boucle d'événements JavaScript">
+  <rect x="8" y="8" width="624" height="224" rx="14" fill="#18181B" stroke="#FACC15" stroke-width="2"/>
+  <text x="320" y="34" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FEF08A">Boucle d'événements JavaScript (Event Loop)</text>
+  <rect x="30" y="64" width="160" height="135" rx="10" fill="#27272A" stroke="#FACC15" stroke-width="2"/>
+  <text x="110" y="88" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FDE047">Call Stack</text>
+  <rect x="48" y="108" width="124" height="26" rx="4" fill="#3F3F46"/>
+  <text x="110" y="121" text-anchor="middle" dominant-baseline="central" font-family="Consolas, monospace" font-size="12" fill="#FFFFFF">afficher()</text>
+  <rect x="48" y="142" width="124" height="26" rx="4" fill="#3F3F46"/>
+  <text x="110" y="155" text-anchor="middle" dominant-baseline="central" font-family="Consolas, monospace" font-size="12" fill="#FFFFFF">main()</text>
+  <rect x="236" y="64" width="170" height="62" rx="10" fill="#27272A" stroke="#38BDF8" stroke-width="2"/>
+  <text x="321" y="88" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7DD3FC">Microtask Queue (prioritaire)</text>
+  <text x="321" y="110" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#E2E8F0">Promise.then / await</text>
+  <rect x="236" y="138" width="170" height="62" rx="10" fill="#27272A" stroke="#A78BFA" stroke-width="2"/>
+  <text x="321" y="162" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#C4B5FD">Macrotask Queue</text>
+  <text x="321" y="184" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#E2E8F0">setTimeout / I/O / DOM</text>
+  <rect x="444" y="64" width="166" height="135" rx="10" fill="#27272A" stroke="#4ADE80" stroke-width="2"/>
+  <text x="527" y="88" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#86EFAC">Web APIs / Libuv</text>
+  <text x="527" y="122" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#E2E8F0">fetch() / timers</text>
+  <text x="527" y="148" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#E2E8F0">fs / réseau</text>
+  <text x="527" y="176" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94A3B8">Exécution non bloquante</text>
+</svg>

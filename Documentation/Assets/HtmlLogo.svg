@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" width="140" height="140" role="img" aria-label="Emblème HTML5">
+  <defs>
+    <linearGradient id="lg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E44D26" />
+      <stop offset="100%" stop-color="#FB923C" />
+    </linearGradient>
+  </defs>
+  <polygon points="70,8 124,39 124,101 70,132 16,101 16,39" fill="url(#lg)" stroke="#F8FAFC" stroke-width="4" />
+  <polygon points="70,18 115,44 115,96 70,122 25,96 25,44" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2" />
+  <text x="70" y="72" text-anchor="middle" dominant-baseline="central"
+        font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="bold" fill="#FFFFFF">HTML</text>
+</svg>
