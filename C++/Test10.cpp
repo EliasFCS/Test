@@ -15,8 +15,7 @@ char Character = '!';
 
 std::string line = Word1 + ' ' + Word2 + Character;
 
-
-
 int main (void) {
+  line.append(" ,again");
   std::cout << line << '\n';
 }
