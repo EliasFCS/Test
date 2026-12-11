@@ -1,5 +1,10 @@
 /* In this Test I made a program that print the size of a Variable in octal. */
 
+// g++ -std=c++20 -Wall -Wextra -Wpedantic Test2.cpp -o program
+
+// rm program
+
+
 #include <iostream>
 #include <string>
 
@@ -17,4 +22,6 @@ int main (void) {
   std::cout << "Variable2: " << sizeof(Variable2) << '\n';
   std::cout << '\n';
   std::cout << "Total:" << sizeof(Variable) + sizeof(Variable1) + sizeof(Variable2) << '\n';
+
+  return 0;
 }

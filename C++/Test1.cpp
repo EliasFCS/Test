@@ -1,5 +1,10 @@
 /* In this Test I play with variables */
 
+// g++ -std=c++20 -Wall -Wextra -Wpedantic Test1.cpp -o program
+
+// rm program
+
+
 #include <iostream>
 #include <string>
 
@@ -42,4 +47,6 @@ int main (void) {
   std::cout << "Variable10: " << Variable10 << '\n';
   std::cout << '\n';
   std::cout << "Variable11: " << Variable11 << '\n';
+  
+  return 0;
 }
