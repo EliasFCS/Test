@@ -1,6 +1,6 @@
 /* In this Test I made a function that do calculs with 2 numbers, with calcul mod selection. */
 
-// g++ -std=c++20 -Wall -Wextra -Wpedantic Test.cpp -o program
+// g++ -std=c++20 -Wall -Wextra -Wpedantic Test3.cpp -o program
 
 // rm program
 

@@ -1,6 +1,6 @@
 /* Print a simple "Hello World!" on the console with a '\n' . */
 
-// g++ -std=c++20 -Wall -Wextra -Wpedantic Test1.cpp -o program
+// g++ -std=c++20 -Wall -Wextra -Wpedantic Test.cpp -o program
 
 // rm program
 
