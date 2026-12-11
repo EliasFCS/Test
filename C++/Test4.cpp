@@ -1,4 +1,4 @@
-/* In this Test I made a function that do calculs with 2 numbers, with calcul mod selection. */
+/* In this Test I used the "auto" variable type. */
 
 // g++ -std=c++20 -Wall -Wextra -Wpedantic Test4.cpp -o program
 

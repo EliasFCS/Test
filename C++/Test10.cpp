@@ -1,4 +1,4 @@
-/* In this Test I broke loops before it reach its limit. */
+/* In this Test I played with strings function and variables. */
 
 // g++ -std=c++20 -Wall -Wextra -Wpedantic Test10.cpp -o program
 
