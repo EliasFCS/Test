@@ -1,4 +1,4 @@
-/* In this Test I will do a system of questionary. */
+/* In this Test I did a system of questionary. */
 
 // g++ -std=c++20 -Wall -Wextra -Wpedantic Test5.cpp -o program
 
