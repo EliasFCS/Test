@@ -1,3 +1,3 @@
-local Test = 'c';
+-- In this Test I print a simple Hello World.
 
-print(Test);
+print("Hello World!")
