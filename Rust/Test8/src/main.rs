@@ -12,6 +12,16 @@ fn main() {
     let strings: [&str; 2] = ["Text1", "Text2"];
 
     println!("numbers[4]: {}", numbers[4]);
+    println!(" ");
     println!("characters[2]: {}", characters[2]);
+    println!(" ");
     println!("strings[1]: {}", strings[1]);
+    println!(" ");
+    println!(" ");
+    println!("numbers: {numbers:#?}");
+    println!(" ");
+    println!("characters: {characters:#?}");
+    println!(" ");
+    println!("strings: {strings:#?}");
+    
 }
