@@ -13,9 +13,16 @@ puts " "
 puts " "
 
 Numbers.each do |number|
-  puts "Numbers[#{number}]"
+  puts "Numbers[]: #{number}"
 end
-
+puts " "
+Chars.each do |char|
+  puts "Chars[]: #{char}"
+end
+puts " "
+Strings.each do |string|
+  puts "Strings[]: #{string}"
+end
 puts " "
 puts " "
 
