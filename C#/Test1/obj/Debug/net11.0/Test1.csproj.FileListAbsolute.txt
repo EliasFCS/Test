@@ -1,0 +1,17 @@
+C:\Users\zoomz\Documents\Test\C#\Test1\bin\Debug\net11.0\Test1.exe
+C:\Users\zoomz\Documents\Test\C#\Test1\bin\Debug\net11.0\Test1.deps.json
+C:\Users\zoomz\Documents\Test\C#\Test1\bin\Debug\net11.0\Test1.runtimeconfig.json
+C:\Users\zoomz\Documents\Test\C#\Test1\bin\Debug\net11.0\Test1.runtimeconfig.dev.json
+C:\Users\zoomz\Documents\Test\C#\Test1\bin\Debug\net11.0\Test1.dll
+C:\Users\zoomz\Documents\Test\C#\Test1\bin\Debug\net11.0\Test1.pdb
+C:\Users\zoomz\Documents\Test\C#\Test1\obj\Debug\net11.0\Test1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zoomz\Documents\Test\C#\Test1\obj\Debug\net11.0\Test1.AssemblyInfoInputs.cache
+C:\Users\zoomz\Documents\Test\C#\Test1\obj\Debug\net11.0\Test1.AssemblyInfo.cs
+C:\Users\zoomz\Documents\Test\C#\Test1\obj\Debug\net11.0\Test1.csproj.CoreCompileInputs.cache
+C:\Users\zoomz\Documents\Test\C#\Test1\obj\Debug\net11.0\Test1.sourcelink.json
+C:\Users\zoomz\Documents\Test\C#\Test1\obj\Debug\net11.0\Test1.dll
+C:\Users\zoomz\Documents\Test\C#\Test1\obj\Debug\net11.0\refint\Test1.dll
+C:\Users\zoomz\Documents\Test\C#\Test1\obj\Debug\net11.0\Test1.pdb
+C:\Users\zoomz\Documents\Test\C#\Test1\obj\Debug\net11.0\Test1.genruntimeconfig.cache
+C:\Users\zoomz\Documents\Test\C#\Test1\obj\Debug\net11.0\ref\Test1.dll
+C:\Users\zoomz\Documents\Test\C#\Test1\obj\Debug\net11.0\Test1.csproj.Up2Date
