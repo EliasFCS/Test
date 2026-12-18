@@ -1,7 +1,7 @@
 # In this Test I will play with lists.
 
 numbers = [3, 12, 34]
-characters = ["a", "B", "C", "d"]
+characters = [~c"a", ~c"B", ~c"C", ~c"d"]
 texts = ["Text", "Text1", "Text2", "Text3"]
 
 IO.puts("numbers[0]: #{Enum.at(numbers, 0)}")
